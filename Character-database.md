@@ -10,7 +10,7 @@ Physical description (magical idol):
 
 Instrument/talent:
 
-Group role:
+Group role: [Lead/soloist/rhythm/flavor]
 
 Backstory:
 
